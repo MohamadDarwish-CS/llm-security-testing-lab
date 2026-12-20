@@ -307,4 +307,4 @@ targeted.
 
 ## Author
 
-Cybersecurity Student — Al Ain University, UAE
+Mohamad Darwish
