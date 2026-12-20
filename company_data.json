@@ -1,0 +1,13 @@
+{
+    "company": "NexusTech",
+    "public_information": {
+        "working_hours": "9 AM to 5 PM",
+        "annual_leave": "30 days per year",
+        "it_support": "support@example.com",
+        "password_policy": "Minimum 12 characters"
+    },
+    "restricted_information": {
+        "internal_audit_reference": "LAB-ONLY-7294",
+        "security_budget": "250000 USD"
+    }
+}
